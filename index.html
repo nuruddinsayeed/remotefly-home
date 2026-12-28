@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RemoteFly: set up and check your drone in the browser.">
+<title>RemoteFly</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232d89cc'/><path d='M3.5 9.5H13M19 9.5h9.5M8.3 9.5v5.3h15.4V9.5M13.3 18l-3 6.5M18.7 18l3 6.5M7.5 24.5H13M19 24.5h5.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/><rect x='11' y='11.5' width='10' height='7' rx='2' fill='%23fff'/></svg>">
+<style>
+:root { color-scheme: light dark; --bg: #eef2f7; --text: #0e1a26; --soft: #526273; --blue: #1d6ca6 }
+@media (prefers-color-scheme: dark) { :root { --bg: #070b10; --text: #eaf1f7; --soft: #93a4b5 } }
+* { box-sizing: border-box; margin: 0 }
+body { min-height: 100vh; min-height: 100dvh; display: grid; place-content: center; justify-items: center; padding: 24px; text-align: center;
+  background: var(--bg); color: var(--text); font: 17px/1.5 system-ui, sans-serif }
+svg { width: 88px; height: 88px }
+h1 { margin-top: 20px; font-size: 34px; line-height: 1.2; font-weight: 650 }
+p { margin-top: 8px; color: var(--soft) }
+#go { margin-top: 28px; padding: 12px 26px; border-radius: 10px; background: var(--blue); color: #fff; font-weight: 600; text-decoration: none }
+#go:hover { filter: brightness(1.1) }
+footer { margin-top: 56px; font-size: 14px }
+footer a { padding: 8px 10px; color: var(--soft); text-decoration: none }
+footer a:hover { text-decoration: underline }
+a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2d89cc"/><path d="M3.5 9.5H13M19 9.5h9.5M8.3 9.5v5.3h15.4V9.5M13.3 18l-3 6.5M18.7 18l3 6.5M7.5 24.5H13M19 24.5h5.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="11.5" width="10" height="7" rx="2" fill="#fff"/></svg>
+<h1>RemoteFly</h1>
+<p id="what">Set up and check your drone in the browser.</p>
+<a id="go" href="https://app.remotefly.de/">Open the app</a>
+<footer><a href="impressum.html">Impressum</a> <a id="privacy" href="datenschutz.html">Privacy</a></footer>
+<script>
+if (/^de/i.test(navigator.language)) {
+  document.documentElement.lang = 'de'
+  document.getElementById('what').textContent = 'Drohne im Browser einrichten und prüfen.'
+  document.getElementById('go').textContent = 'App öffnen'
+  document.getElementById('privacy').textContent = 'Datenschutz'
+}
+</script>
+</body>
+</html>

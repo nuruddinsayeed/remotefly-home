@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Impressum – RemoteFly</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232d89cc'/><path d='M3.5 9.5H13M19 9.5h9.5M8.3 9.5v5.3h15.4V9.5M13.3 18l-3 6.5M18.7 18l3 6.5M7.5 24.5H13M19 24.5h5.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/><rect x='11' y='11.5' width='10' height='7' rx='2' fill='%23fff'/></svg>">
+<style>
+:root { color-scheme: light dark; --bg: #eef2f7; --text: #0e1a26; --soft: #526273; --line: #cdd7e2; --blue: #1d6ca6 }
+@media (prefers-color-scheme: dark) { :root { --bg: #070b10; --text: #eaf1f7; --soft: #93a4b5; --line: #24303c; --blue: #77bcee } }
+* { box-sizing: border-box; margin: 0 }
+body { max-width: 720px; margin: 0 auto; padding: 24px 20px 56px; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, sans-serif; overflow-wrap: break-word }
+header, footer { display: flex; align-items: center; justify-content: space-between; gap: 16px }
+header a { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; text-decoration: none }
+header .de, header .en { color: var(--soft); font-weight: 400 }
+header svg { width: 32px; height: 32px }
+footer { justify-content: flex-start; margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px }
+h1 { margin: 40px 0 8px; font-size: 30px; line-height: 1.25; hyphens: auto }
+h2 { margin: 28px 0 4px; font-size: 18px }
+p + p, ul + p { margin-top: 10px }
+ul { padding-left: 20px }
+.soft { color: var(--soft) }
+.box { margin: 14px 0; padding: 12px 16px; border: 1px solid var(--line); border-radius: 10px }
+address { margin-top: 8px; font-style: normal }
+a { color: var(--blue) }
+html[lang=de] .en, html[lang=en] .de { display: none }
+</style>
+</head>
+<body>
+<header>
+<a href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#2d89cc"/><path d="M3.5 9.5H13M19 9.5h9.5M8.3 9.5v5.3h15.4V9.5M13.3 18l-3 6.5M18.7 18l3 6.5M7.5 24.5H13M19 24.5h5.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="11.5" width="10" height="7" rx="2" fill="#fff"/></svg> RemoteFly</a>
+<a class="de" href="#en" hreflang="en">English</a><a class="en" href="#de" hreflang="de">Deutsch</a>
+</header>
+<main>
+<h1>Impressum</h1>
+<p class="de soft">Angaben nach § 18 Abs. 1 MStV</p>
+<p class="en soft" lang="en">Legal notice under German law (§ 18 (1) MStV)</p>
+<address>
+Nur Uddin Muhammad Syeed<br>
+Nibelungenplatz 1<br>
+60318 Frankfurt am Main<br>
+Deutschland
+</address>
+
+<h2><span class="de">Kontakt</span><span class="en" lang="en">Contact</span></h2>
+<p>
+<span class="de">E-Mail</span><span class="en" lang="en">Email</span>: <a href="mailto:nuruddinsayeed22@gmail.com">nuruddinsayeed22@gmail.com</a>
+</p>
+
+<p class="de soft box">RemoteFly ist ein privates, nicht kommerzielles Forschungsprojekt. Dieses Impressum gilt für remotefly.de, app.remotefly.de und die Android-App RemoteFly Mission Control.</p>
+<p class="en soft box" lang="en">RemoteFly is a private, non-commercial research project. This notice applies to remotefly.de, app.remotefly.de and the Android app RemoteFly Mission Control.</p>
+</main>
+<footer>
+<a class="other" href="datenschutz.html"><span class="de">Datenschutz</span><span class="en">Privacy</span></a>
+<a href="https://app.remotefly.de/"><span class="de">Zur App</span><span class="en">Open the app</span></a>
+</footer>
+<script>
+// the language in the address (#de, #en), else the browser's
+function language () {
+  const asked = location.hash.slice(1)
+  const l = ['de', 'en'].includes(asked) ? asked : /^de/i.test(navigator.language) ? 'de' : 'en'
+  document.documentElement.lang = l
+  document.title = { de: 'Impressum', en: 'Impressum' }[l] + ' – RemoteFly'
+  for (const a of document.querySelectorAll('.other')) a.hash = l
+}
+addEventListener('hashchange', language)
+language()
+</script>
+</body>
+</html>
